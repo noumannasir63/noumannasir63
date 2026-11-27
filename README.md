@@ -1,7 +1,5 @@
 # Hi, I'm Muhammad Nouman Nasir 👋
 
-<a href="https://github.com/noumannasir63"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&vCenter=true&width=620&lines=Senior+QA+Engineer+%C2%B7+5+years+experience;QA+Automation+%C2%B7+SDET;Selenium+%2B+Python+%7C+Playwright+%7C+Postman;Banking+%26+FinTech+QA" alt="Senior QA Engineer, QA Automation, SDET" /></a>
-
 ### Senior QA Engineer · QA Automation · SDET — Lahore, Pakistan
 
 I help teams ship web, desktop and mobile apps without critical bugs. I have **5 years of experience in manual and automation testing** for banking, fintech and enterprise software.
