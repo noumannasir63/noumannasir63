@@ -58,6 +58,6 @@ I help teams ship web, desktop and mobile apps without critical bugs. I have **5
 Open to **Senior QA Engineer, QA Automation Engineer and SDET** roles (remote, hybrid or on-site).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-nouman-nasir)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.noumanasir@gmail.com)
+[![Email](https://img.shields.io/badge/m.noumanasir%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.noumanasir@gmail.com)
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/mn_nouman)
 [![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~017b618bab3204d022)
