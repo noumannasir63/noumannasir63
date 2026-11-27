@@ -39,10 +39,11 @@ I help teams ship web, desktop and mobile apps without critical bugs. I have **5
 
 ---
 
-### 📂 Featured project
+### 📂 Featured projects
 
 | Project | What it shows |
 |---|---|
+| [**playwright-pom-framework**](https://github.com/noumannasir63/playwright-pom-framework) | E2E tests with Playwright + TypeScript: Page Object Model, saved login session, cross-browser runs and GitHub Actions CI |
 | [**Selenium-BDD-with-POM**](https://github.com/noumannasir63/Selenium-BDD-with-POM) | UI automation framework with Selenium WebDriver (Python), Behave BDD, Page Object Model and Allure reports |
 
 ---
